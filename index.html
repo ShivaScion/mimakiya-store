@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mimakiya by MClothings — Trendy Styles. Everyday Comfort.</title>
+  <meta name="description" content="Mimakiya by MClothings — custom-crafted kurta sets, Mull Chanderi, festive shimmer silhouettes, shoppable reels, live video styling, and effortless everyday Indian wear.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://mimakiya.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,300..800;1,400&family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Subtle Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 1. KALKI-Style Thin Dark Announcement Bar (WCAG 2.2.2 Pauseable) -->
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="announcement-viewport">
+      <div class="announcement-track" id="announcement-track"></div>
+    </div>
+    <button type="button" class="ticker-toggle" id="ticker-toggle" aria-label="Pause announcements" title="Pause announcements">
+      <svg class="icon-pause" viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
+      <svg class="icon-play" viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>
+    </button>
+  </div>
+
+  <!-- 2. KALKI Two-Tier Header + Fabindia Multi-Column Mega-Menu -->
+  <header class="site-header" id="site-header">
+    <!-- Row 1: Utility Bar -->
+    <div class="header-top">
+      <div class="header-inner header-top-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn mobile-only" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6.5" x2="21" y2="6.5"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="17.5" x2="15" y2="17.5"/>
+            </svg>
+          </button>
+
+          <nav class="segment-nav desktop-only" aria-label="Brand segments">
+            <a href="#curated-fits" class="is-active" data-filter-link="all">Women</a>
+            <a href="#trending-styles">Festive</a>
+            <a href="#mehek">Mehek</a>
+            <a href="#celebrity-spotted">Atelier</a>
+            <button type="button" class="find-store-btn" id="find-store-btn">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9.5 4.8 4h14.4L21 9.5M4 10v9.5a.5.5 0 0 0 .5.5h15a.5.5 0 0 0 .5-.5V10"/>
+                <path d="M9.5 20v-6h5v6M3 9.5a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/>
+              </svg>
+              <span>Find Store</span>
+            </button>
+          </nav>
+        </div>
+
+        <a href="#top" class="brand-logo" aria-label="Mimakiya by MClothings home">
+          <img
+            src="https://mimakiya.com/cdn/shop/files/Mimakiya_Logo_PNG_6d369d94-fa30-4889-a6ab-d31e256ae1eb.png?v=1793804358&width=600"
+            alt="Mimakiya by MClothings"
+            width="160"
+            height="52"
+          >
+        </a>
+
+        <div class="header-actions">
+          <!-- KALKI Inline Search + Visual Search Icon Slot -->
+          <div class="header-search-bar desktop-only" role="search">
+            <button type="button" class="header-search-trigger" id="search-inline-trigger" aria-label="Search Mimakiya catalog">
+              <span class="search-placeholder">Search kurta sets, Chanderi…</span>
+            </button>
+            <button type="button" class="search-visual-btn" id="visual-search-btn" title="Visual search (add-on ready)" aria-label="Visual search info">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/>
+                <circle cx="12" cy="12" r="3.2"/>
+              </svg>
+            </button>
+            <button type="button" class="search-submit-btn" id="search-icon-submit" aria-label="Open search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m20 20-3.5-3.5"/>
+              </svg>
+            </button>
+          </div>
+
+          <button type="button" class="icon-btn mobile-only" id="search-open" aria-label="Search products" aria-controls="search-dialog">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>
+          </button>
+
+          <a class="icon-btn wa-icon-link desktop-only" href="https://wa.me/918849846661?text=Hi%20Mimakiya%2C%20I%20would%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
+              <path d="M9.5 8.8c.2-.4.5-.4.8-.4h.6c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.5.6c-.1.1-.1.3 0 .5a6.6 6.6 0 0 0 2.7 2.4c.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.3.3.6a2.3 2.3 0 0 1-2.1 1.7c-1.4 0-3.4-.9-4.9-2.4s-2.4-3.3-2.3-4.6c0-.4.3-.7.9-1Z"/>
+            </svg>
+          </a>
+
+          <button type="button" class="icon-btn desktop-only" id="account-btn" aria-label="Book live shopping or sign in">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4.5 20a7.5 7.5 0 0 1 15 0"/>
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn badge-btn" id="wishlist-open" aria-label="Open wishlist" aria-controls="wishlist-dialog">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20.5s-7.5-4.6-9.5-9.1C1.1 8.2 3.1 4.5 6.8 4.5c2.1 0 3.7 1.1 5.2 2.9 1.5-1.8 3.1-2.9 5.2-2.9 3.7 0 5.7 3.7 4.3 6.9-2 4.5-9.5 9.1-9.5 9.1Z"/>
+            </svg>
+            <span class="count-badge" id="wishlist-count" hidden>0</span>
+          </button>
+
+          <button type="button" class="bag-btn" id="cart-open" aria-label="Open shopping bag" aria-controls="cart-dialog">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5.5 8h13l1.2 12.2a1 1 0 0 1-1 1.1H5.3a1 1 0 0 1-1-1.1L5.5 8Z"/>
+              <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2"/>
+            </svg>
+            <span class="bag-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Category Navigation Bar (KALKI Ready-to-Ship Pill + Fabindia Mega-Menu Triggers) -->
+    <div class="header-bottom desktop-only">
+      <div class="header-inner">
+        <nav class="category-nav" id="category-nav" aria-label="Product categories">
+          <button type="button" class="cat-link cat-pill-rts" data-mega-trigger="ready-to-ship" aria-expanded="false">Ready to Ship</button>
+          <button type="button" class="cat-link" data-mega-trigger="kurta-sets" aria-expanded="false">Kurta Sets</button>
+          <button type="button" class="cat-link" data-mega-trigger="festive-silk" aria-expanded="false">Festive Silk</button>
+          <button type="button" class="cat-link" data-mega-trigger="mull-chanderi" aria-expanded="false">Mull Chanderi</button>
+          <button type="button" class="cat-link" data-mega-trigger="co-ord-sets" aria-expanded="false">Co-Ord Sets</button>
+          <a href="#lookbook" class="cat-link">Gowns</a>
+          <a href="#bestsellers" class="cat-link">Bestsellers</a>
+          <a href="#new-in" class="cat-link">New In</a>
+          <a href="#shoppable-reels" class="cat-link cat-link-story">Reels</a>
+          <a href="#celebrity-spotted" class="cat-link">Celebrity Edit</a>
+          <a href="#our-stores" class="cat-link">Our Stores</a>
+          <a href="#curated-fits" class="cat-link">Sale</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Fabindia-Style Multi-Column Mega-Menu Panel -->
+    <div class="mega-menu" id="mega-menu" role="region" aria-label="Category menu" hidden>
+      <div class="mega-menu-inner" id="mega-menu-content"></div>
+    </div>
+    <div class="mega-backdrop" id="mega-backdrop" hidden></div>
+  </header>
+
+  <main id="main-content">
+    <div id="top"></div>
+
+    <!-- 3. Nishorama Hero Slider (Full-Bleed Rounded Architectural Frame) -->
+    <section class="section-pad hero-section" aria-roledescription="carousel" aria-label="Featured campaigns">
+      <div class="hero-frame">
+        <div class="hero-controls">
+          <button type="button" class="circle-ctrl" data-hero-dir="prev" aria-label="Previous campaign slide">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="circle-ctrl" data-hero-dir="next" aria-label="Next campaign slide">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="hero-track" id="hero-track" tabindex="0" aria-label="Campaign slides"></div>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Slide selector"></div>
+          <button type="button" class="hero-pause-btn" id="hero-pause" aria-label="Pause hero slideshow">
+            <svg class="icon-pause" viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
+            <svg class="icon-play" viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KALKI Dispatch & Service Info Strip (Minimalist 4-Column Thin-Line Icons) -->
+    <section class="section-pad dispatch-section" id="dispatch-strip" aria-label="Service promises">
+      <div class="dispatch-strip" id="dispatch-grid"></div>
+    </section>
+
+    <!-- 5. KALKI Highlighted Video / "Trending Styles" 5-Card Staggered Coverflow -->
+    <section class="section-pad coverflow-section reveal-section" id="trending-styles" aria-roledescription="carousel" aria-label="Trending Styles video lookbook">
+      <div class="section-head section-head-center">
+        <span class="eyebrow">Motion Lookbook · Ready to Wear</span>
+        <h2 class="section-title-serif">Trending Styles</h2>
+        <p class="section-sub">Swipe through our most-loved silhouettes in motion. Tap any center frame to inspect fabric, sizes, and instant dispatch.</p>
+      </div>
+
+      <div class="coverflow-shell">
+        <button type="button" class="coverflow-arrow coverflow-prev" id="coverflow-prev" aria-label="Previous trending style">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+
+        <div class="coverflow-stage" id="coverflow-stage" tabindex="0" aria-label="Trending styles coverflow"></div>
+
+        <button type="button" class="coverflow-arrow coverflow-next" id="coverflow-next" aria-label="Next trending style">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="coverflow-footer">
+        <div class="coverflow-dots" id="coverflow-dots"></div>
+        <button type="button" class="text-btn subtle-btn" id="coverflow-pause" aria-label="Pause trending carousel">Pause auto-slide</button>
+      </div>
+    </section>
+
+    <!-- 6. New In Strip (Nishorama Horizontal Scroll-Snap Cards w/ Dual Hover Swap) -->
+    <section class="section-pad reveal-section" id="new-in">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Fresh From Our Atelier</span>
+          <h2 class="section-title-serif">New Arrivals</h2>
+        </div>
+        <div class="strip-controls">
+          <button type="button" class="circle-ctrl subtle" data-scroll-target="new-in-track" data-dir="-1" aria-label="Scroll new arrivals left">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="circle-ctrl subtle" data-scroll-target="new-in-track" data-dir="1" aria-label="Scroll new arrivals right">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <a href="#curated-fits" class="view-all-link">View All</a>
+        </div>
+      </div>
+      <div class="product-strip" id="new-in-track"></div>
+    </section>
+
+    <!-- 7. Lakshita Shoppable Reels ("Mimakiya Stories" — 9:16 + Direct Add to Bag) -->
+    <section class="section-pad reels-section reveal-section" id="shoppable-reels">
+      <div class="reels-panel">
+        <div class="section-head">
+          <div class="reels-title-group">
+            <span class="eyebrow">@mclothingsofficial · Shoppable Video</span>
+            <h2 class="section-title-serif">Watch &amp; Shop Reels</h2>
+          </div>
+          <button type="button" class="story-open-pill" id="open-first-reel">
+            <span class="mini-ring" aria-hidden="true"></span>
+            <span>Launch Story Viewer</span>
+          </button>
+        </div>
+
+        <div class="reels-strip" id="reels-strip"></div>
+      </div>
+    </section>
+
+    <!-- 8. Asymmetric Editorial Category Lookbook Mosaic -->
+    <section class="section-pad reveal-section" id="lookbook">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Signature Silhouettes</span>
+          <h2 class="section-title-serif">Shop by Category</h2>
+        </div>
+        <span class="meta-caption">6 Curated Collections · 118+ Styles</span>
+      </div>
+      <div class="lookbook-mosaic" id="lookbook-grid"></div>
+    </section>
+
+    <!-- 9. Mehek Signature Capsule Banner (Editorial Offset Panel) -->
+    <section class="section-pad reveal-section" id="mehek">
+      <div class="capsule-card">
+        <div class="capsule-media">
+          <img
+            src="https://mimakiya.com/cdn/shop/files/mclothings_website_banner_11.png?v=1764245466&width=1800"
+            alt="Mehek pastel kurta collection showcasing rose, sage, aqua, lilac, and lemon ensembles"
+            loading="lazy"
+          >
+        </div>
+        <div class="capsule-caption">
+          <div class="capsule-copy">
+            <span class="eyebrow">Signature Capsule · Mehek</span>
+            <h2 class="section-title-serif">A collection inspired by sunlight and serenity.</h2>
+            <p>Breathable Mull Chanderi, lively prints, and effortless grace designed for women who carry warmth into every season.</p>
+          </div>
+          <div class="capsule-actions">
+            <button type="button" class="btn-primary" data-jump-filter="mull-chanderi">Explore Mehek Edit</button>
+            <button type="button" class="btn-outline" data-open-live>Book Video Styling</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Curated Fits for You (Nishorama Rounded Panel + Gliding Pill Tabs) -->
+    <section class="section-pad reveal-section" id="curated-fits">
+      <div class="fits-panel">
+        <div class="fits-head">
+          <div>
+            <span class="eyebrow">Filter by Fabric &amp; Mood</span>
+            <h2 class="section-title-serif">Curated Fits for You</h2>
+          </div>
+
+          <div class="tabs-scroller">
+            <div class="tabs-bar" id="fits-tabs" role="tablist" aria-label="Filter curated outfits by fabric">
+              <span class="tab-glider" id="tab-glider" aria-hidden="true"></span>
+              <button type="button" class="tab-pill is-active" role="tab" aria-selected="true" data-filter="all">All Fits</button>
+              <button type="button" class="tab-pill" role="tab" aria-selected="false" data-filter="festive-silk">Festive Silk</button>
+              <button type="button" class="tab-pill" role="tab" aria-selected="false" data-filter="mull-chanderi">Mull Chanderi</button>
+              <button type="button" class="tab-pill" role="tab" aria-selected="false" data-filter="modal-muslin">Modal Muslin</button>
+              <button type="button" class="tab-pill" role="tab" aria-selected="false" data-filter="silk-edit">Silk &amp; Linen</button>
+              <button type="button" class="tab-pill" role="tab" aria-selected="false" data-filter="co-ord">Co-Ord Sets</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="fits-grid" aria-live="polite"></div>
+
+        <div class="fits-footer">
+          <span class="meta-caption" id="fits-count">Showing 8 of 25 styles</span>
+          <button type="button" class="btn-outline" id="toggle-all-fits">Show All Styles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Bestsellers Strip -->
+    <section class="section-pad reveal-section" id="bestsellers">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Most-Loved Across India</span>
+          <h2 class="section-title-serif">Bestsellers</h2>
+        </div>
+        <div class="strip-controls">
+          <button type="button" class="circle-ctrl subtle" data-scroll-target="bestsellers-track" data-dir="-1" aria-label="Scroll bestsellers left">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="circle-ctrl subtle" data-scroll-target="bestsellers-track" data-dir="1" aria-label="Scroll bestsellers right">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="product-strip" id="bestsellers-track"></div>
+    </section>
+
+    <!-- 12. Lakshita Celebrity Endorsement ("Celebrity Spotted") -->
+    <section class="section-pad celebrity-section reveal-section" id="celebrity-spotted">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Spotlight · Styled Looks</span>
+          <h2 class="section-title-serif">Celebrity Spotted</h2>
+          <p class="section-sub">Editorial muses &amp; festive spotlights linked straight to the exact Mimakiya ensemble. <span class="placeholder-note">(Demo muse portraits — swappable via Shopify Metaobjects)</span></p>
+        </div>
+        <div class="strip-controls">
+          <button type="button" class="circle-ctrl subtle" data-scroll-target="celebrity-track" data-dir="-1" aria-label="Scroll celebrity looks left">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="circle-ctrl subtle" data-scroll-target="celebrity-track" data-dir="1" aria-label="Scroll celebrity looks right">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="celebrity-strip" id="celebrity-track"></div>
+    </section>
+
+    <!-- 13. Lakshita Our Stores Showcase (Asymmetric Atelier Gallery + Locator Dialog) -->
+    <section class="section-pad stores-section reveal-section" id="our-stores">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Flagship Experience · Surat &amp; Virtual</span>
+          <h2 class="section-title-serif">Our Stores &amp; Atelier</h2>
+          <p class="section-sub">Step into our world of textiles — book an in-person styling table in Surat or join us over a private live video session.</p>
+        </div>
+        <button type="button" class="btn-outline" id="open-stores-btn">Store Locator &amp; Hours</button>
+      </div>
+
+      <div class="stores-gallery" id="stores-gallery"></div>
+    </section>
+
+    <!-- 14. About Mimakiya Brand Story Split Card -->
+    <section class="section-pad reveal-section" id="about">
+      <div class="about-card">
+        <div class="about-media">
+          <img
+            src="https://mimakiya.com/cdn/shop/files/IMG_7256_304ea535-9b22-480e-a88f-5fbe7e7d3734.jpg?v=1754205726&width=900"
+            alt="Mimakiya artisanal ethnic wear craftsmanship"
+            loading="lazy"
+          >
+          <div class="about-badge-float">
+            <span class="num-kpi">118+</span>
+            <span class="kpi-label">Crafted Silhouettes</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">About Mimakiya · By MClothings</span>
+          <h2 class="section-title-serif">Trendy styles. Everyday comfort. Every woman.</h2>
+          <p>Mimakiya is an e-commerce fashion house from MClothings in Surat, created with a quiet conviction: every woman deserves clothing that feels as effortless at hour ten as it looked in minute one.</p>
+          <p>Whether you're dressing for a festive evening, a family gathering, or a sunlit weekday morning, our ensembles balance thoughtful ethnic craft, breathable natural-feel drapes, and luminous finishes.</p>
+
+          <div class="trust-grid">
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              <div><strong>Cash On Delivery</strong><span>Available pan-India</span></div>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a15 15 0 0 1 0 19M12 2.5a15 15 0 0 0 0 19"/></svg>
+              <div><strong>Worldwide Shipping</strong><span>Direct from Surat</span></div>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 6v6c0 4.5 3.1 8.4 7.5 9.5 4.4-1.1 7.5-5 7.5-9.5V6L12 2.5Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <div><strong>Secure Payments</strong><span>UPI, Cards &amp; NetBanking</span></div>
+            </div>
+            <div class="trust-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              <div><strong>5-Day Easy Returns</strong><span>Quick size exchange</span></div>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <button type="button" class="btn-primary" data-open-live>Book Live Video Call</button>
+            <a href="https://wa.me/918849846661" target="_blank" rel="noopener noreferrer" class="text-btn">WhatsApp Atelier →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Signature Nishorama Wordmark Footer + Popular Searches Index -->
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-signature">
+        <span class="script-flourish">Curated collection for every moment!</span>
+        <div class="wordmark-giant" aria-hidden="true">MIMAKIYA</div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col footer-newsletter">
+          <h3>Join the Mimakiya Inner Circle</h3>
+          <p>First access to limited festive drops, styling reels, and private Surat studio previews.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="you@example.com" required>
+            <button type="submit">Join</button>
+          </form>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/mclothingsofficial/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/MClothingsofficial" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.youtube.com/@mclothingsofficial2349" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </div>
+        </div>
+
+        <details class="footer-accordion" open>
+          <summary>Shop</summary>
+          <ul>
+            <li><a href="#new-in">New Arrivals</a></li>
+            <li><a href="#bestsellers">Bestsellers</a></li>
+            <li><a href="#trending-styles">Trending Styles</a></li>
+            <li><a href="#curated-fits" data-filter-link="mull-chanderi">Mull Chanderi</a></li>
+            <li><a href="#curated-fits" data-filter-link="festive-silk">Festive Silk</a></li>
+            <li><a href="#curated-fits" data-filter-link="co-ord">Co-Ord Sets</a></li>
+          </ul>
+        </details>
+
+        <details class="footer-accordion" open>
+          <summary>Client Care</summary>
+          <ul>
+            <li><button type="button" class="footer-link-btn" data-open-live>Live Video Shopping</button></li>
+            <li><button type="button" class="footer-link-btn" id="footer-store-btn">Our Stores &amp; Appointments</button></li>
+            <li><a href="#dispatch-strip">24-Hour Dispatch &amp; Shipping</a></li>
+            <li><a href="#about">5-Day Easy Returns</a></li>
+            <li><a href="mailto:mclothing632@gmail.com">mclothing632@gmail.com</a></li>
+            <li><a href="tel:+918849846661">+91 88498 46661</a></li>
+          </ul>
+        </details>
+
+        <details class="footer-accordion" open>
+          <summary>Surat Flagship</summary>
+          <address class="footer-address">
+            <strong>MClothings / Mimakiya</strong><br>
+            Sagar Industrial Estate, C-4/5,<br>
+            Vasta Devdi Rd, Tunki, Katargam,<br>
+            Surat, Gujarat 395004<br>
+            <span class="hours-note">Mon – Sat · 10:30 AM – 7:30 PM</span>
+          </address>
+          <div class="pay-badges" aria-label="Accepted payment methods">
+            <span>UPI</span>
+            <span>Visa</span>
+            <span>Mastercard</span>
+            <span>RuPay</span>
+            <span>COD</span>
+          </div>
+        </details>
+      </div>
+
+      <!-- Popular Searches Card -->
+      <div class="popular-searches" id="popular-searches"></div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mimakiya by MClothings. Crafted in Surat, Gujarat.</span>
+        <span class="footer-legal">Prototype storefront · Custom Shopify OS 2.0 ready</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 16. Global Floating Utilities (Lakshita Story Ring + KALKI WhatsApp & Live Shopping) -->
+  <button type="button" class="floating-story-ring" id="floating-story-ring" aria-label="Watch Mimakiya shoppable story reels">
+    <span class="story-ring-avatar">
+      <img src="https://mimakiya.com/cdn/shop/files/DSC7582.jpg?v=1793885643&width=300" alt="" width="56" height="56">
+      <span class="ring-play-badge" aria-hidden="true">▶</span>
+    </span>
+    <span class="story-ring-label">Stories</span>
+  </button>
+
+  <div class="floating-utility-stack" aria-label="Quick concierge actions">
+    <a class="float-pill float-wa" href="https://wa.me/918849846661?text=Hi%20Mimakiya%2C%20I%20would%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
+      </svg>
+      <span>WhatsApp Chat</span>
+    </a>
+    <button type="button" class="float-pill float-live" data-open-live aria-label="Live Video Shopping">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/>
+        <path d="m16 10.5 5.5-3v9l-5.5-3"/>
+      </svg>
+      <span>Live Shopping</span>
+    </button>
+  </div>
+
+  <!-- DIALOG 1: Full-Screen Lakshita 9:16 Shoppable Reel Viewer -->
+  <dialog class="reel-dialog" id="reel-dialog" aria-label="Shoppable story reel viewer">
+    <div class="reel-viewer">
+      <button type="button" class="reel-nav-btn reel-prev" id="reel-prev" aria-label="Previous reel">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+
+      <div class="reel-phone-frame">
+        <div class="reel-progress-bars" id="reel-progress-bars"></div>
+
+        <div class="reel-topbar">
+          <div class="reel-author">
+            <img src="https://mimakiya.com/cdn/shop/files/Mimakiya_Logo_PNG_6d369d94-fa30-4889-a6ab-d31e256ae1eb.png?v=1793804358&width=200" alt="" width="30" height="30">
+            <div>
+              <strong id="reel-handle">@mclothingsofficial</strong>
+              <span id="reel-views">48.2K views</span>
+            </div>
+          </div>
+          <div class="reel-top-actions">
+            <button type="button" class="reel-icon-ctrl" id="reel-pause-btn" aria-label="Pause reel">
+              <svg class="icon-pause" viewBox="0 0 16 16" width="13" height="13" fill="currentColor"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
+              <svg class="icon-play" viewBox="0 0 16 16" width="13" height="13" fill="currentColor"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>
+            </button>
+            <button type="button" class="reel-icon-ctrl" id="reel-mute-btn" aria-label="Unmute reel" title="Demo audio preview">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path class="mute-x" d="m22 9-6 6M16 9l6 6"/></svg>
+            </button>
+            <button type="button" class="reel-icon-ctrl" id="reel-close-btn" aria-label="Close reel viewer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="reel-media-stage" id="reel-media-stage">
+          <img id="reel-img" src="" alt="" class="reel-img">
+          <div class="reel-tap-zones">
+            <button type="button" class="tap-prev" id="reel-tap-prev" aria-label="Previous frame"></button>
+            <button type="button" class="tap-next" id="reel-tap-next" aria-label="Next frame"></button>
+          </div>
+        </div>
+
+        <div class="reel-bottom-overlay">
+          <div class="reel-caption-box">
+            <strong id="reel-title"></strong>
+            <p id="reel-caption"></p>
+          </div>
+
+          <div class="reel-shop-card" id="reel-shop-card">
+            <img id="reel-prod-img" src="" alt="">
+            <div class="reel-prod-info">
+              <strong id="reel-prod-title"></strong>
+              <span class="reel-prod-price" id="reel-prod-price"></span>
+              <div class="reel-sizes" id="reel-sizes" role="group" aria-label="Select size"></div>
+            </div>
+            <button type="button" class="reel-atc-btn" id="reel-atc-btn">Add to Bag</button>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="reel-nav-btn reel-next" id="reel-next" aria-label="Next reel">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 2: Quick View / Mini-PDP Modal (Size Guide, Pincode ETA, Live Video CTA) -->
+  <dialog class="qv-dialog" id="qv-dialog" aria-label="Product quick view">
+    <button type="button" class="dialog-close qv-close" data-close-dialog="qv-dialog" aria-label="Close quick view">×</button>
+    <div class="qv-body" id="qv-body"></div>
+  </dialog>
+
+  <!-- DIALOG 3: Cart Drawer -->
+  <dialog class="drawer-dialog drawer-right" id="cart-dialog" aria-label="Shopping bag">
+    <div class="drawer-inner">
+      <div class="drawer-head">
+        <h2>Your Bag <span class="muted-count" id="cart-drawer-count">(0)</span></h2>
+        <button type="button" class="dialog-close" data-close-dialog="cart-dialog" aria-label="Close bag">×</button>
+      </div>
+      <div class="shipping-meter" id="shipping-meter">
+        <p id="shipping-meter-text">Add ₹2,999 for complimentary express shipping</p>
+        <div class="meter-track"><div class="meter-fill" id="shipping-meter-fill"></div></div>
+      </div>
+      <div class="drawer-scroll" id="cart-items"></div>
+      <div class="cart-upsell" id="cart-upsell"></div>
+      <div class="drawer-foot" id="cart-foot">
+        <label class="order-note-wrap">
+          <span>Order Note / Alteration Request</span>
+          <input type="text" id="order-note" placeholder="e.g., Sleeve length 17 in, gift message…">
+        </label>
+        <div class="cart-subtotal-row">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">₹0</strong>
+        </div>
+        <p class="tax-note">All taxes &amp; duties included · Free COD available</p>
+        <button type="button" class="btn-primary full-btn" id="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 4: Wishlist Drawer -->
+  <dialog class="drawer-dialog drawer-right" id="wishlist-dialog" aria-label="Saved wishlist">
+    <div class="drawer-inner">
+      <div class="drawer-head">
+        <h2>Saved Styles <span class="muted-count" id="wishlist-drawer-count">(0)</span></h2>
+        <button type="button" class="dialog-close" data-close-dialog="wishlist-dialog" aria-label="Close wishlist">×</button>
+      </div>
+      <div class="drawer-scroll" id="wishlist-items"></div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 5: Predictive Search Overlay -->
+  <dialog class="search-dialog" id="search-dialog" aria-label="Search catalog">
+    <div class="search-inner">
+      <div class="search-top-row">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="search-input" placeholder="Search Salsa Crush, Mull Chanderi, 2818, Co-Ord…" autocomplete="off">
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="search-dialog" aria-label="Close search">×</button>
+      </div>
+      <div class="search-trending">
+        <span class="meta-caption">Popular:</span>
+        <button type="button" class="search-chip" data-query="Mull Chanderi">Mull Chanderi</button>
+        <button type="button" class="search-chip" data-query="Salsa Crush">Salsa Crush</button>
+        <button type="button" class="search-chip" data-query="Shimmer">Shimmer</button>
+        <button type="button" class="search-chip" data-query="Co-Ord">Co-Ord</button>
+        <button type="button" class="search-chip" data-query="Modal Muslin">Modal Muslin</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 6: Our Stores & Appointment Locator (/pages/our-stores) -->
+  <dialog class="info-dialog" id="stores-dialog" aria-label="Our Stores and Atelier">
+    <div class="info-dialog-inner">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">MClothings Flagship Experience</span>
+          <h2 class="section-title-serif">Our Stores &amp; Appointments</h2>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="stores-dialog" aria-label="Close store locator">×</button>
+      </div>
+      <div class="stores-modal-grid" id="stores-modal-grid"></div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 7: Live Video Shopping / Appointment Booking -->
+  <dialog class="info-dialog info-dialog-narrow" id="live-dialog" aria-label="Book Live Video Shopping">
+    <div class="info-dialog-inner">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">1-on-1 Styling · Surat Studio</span>
+          <h2 class="section-title-serif">Live Video Shopping</h2>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="live-dialog" aria-label="Close live shopping modal">×</button>
+      </div>
+      <p class="modal-intro">Compare fabrics, drapes, and embroidery live over WhatsApp video with our Mimakiya stylist before placing your order.</p>
+      <form class="booking-form" id="live-booking-form">
+        <label>Your Name <input type="text" name="name" placeholder="Full name" required></label>
+        <label>WhatsApp Number <input type="tel" name="phone" placeholder="+91 98XXX XXXXX" required></label>
+        <div class="form-row-2">
+          <label>Preferred Date <input type="date" name="date" required></label>
+          <label>Preferred Slot
+            <select name="slot">
+              <option>11:00 AM – 1:00 PM IST</option>
+              <option>2:00 PM – 4:30 PM IST</option>
+              <option>5:00 PM – 7:00 PM IST</option>
+            </select>
+          </label>
+        </div>
+        <label>Styles to View (Optional) <input type="text" name="notes" placeholder="e.g., Salsa Crush 1037, Mull Chanderi sets"></label>
+        <button type="submit" class="btn-primary full-btn">Confirm Video Session Request</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 8: Mobile Navigation Drawer -->
+  <dialog class="drawer-dialog drawer-left" id="nav-drawer" aria-label="Mobile menu">
+    <div class="drawer-inner">
+      <div class="drawer-head">
+        <img src="https://mimakiya.com/cdn/shop/files/Mimakiya_Logo_PNG_6d369d94-fa30-4889-a6ab-d31e256ae1eb.png?v=1793804358&width=400" alt="Mimakiya" class="drawer-logo">
+        <button type="button" class="dialog-close" data-close-dialog="nav-drawer" aria-label="Close menu">×</button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a href="#curated-fits" class="mobile-rts-link" data-nav-close>Ready to Ship · 24h</a>
+        <a href="#trending-styles" data-nav-close>Trending Styles (Video)</a>
+        <a href="#shoppable-reels" data-nav-close>Shoppable Reels</a>
+        <a href="#new-in" data-nav-close>New Arrivals</a>
+        <a href="#bestsellers" data-nav-close>Bestsellers</a>
+        <a href="#lookbook" data-nav-close>Shop by Category</a>
+        <a href="#mehek" data-nav-close>Mehek Capsule</a>
+        <a href="#celebrity-spotted" data-nav-close>Celebrity Spotted</a>
+        <a href="#our-stores" data-nav-close>Our Stores</a>
+        <a href="#about" data-nav-close>About Mimakiya</a>
+      </nav>
+      <div class="mobile-drawer-foot">
+        <button type="button" class="btn-primary full-btn" data-open-live data-nav-close>Book Live Video Shopping</button>
+        <a href="https://wa.me/918849846661" target="_blank" rel="noopener noreferrer" class="btn-outline full-btn">WhatsApp +91 88498 46661</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Private commercial documents (keep local only)
+*.pdf
+
+# Vercel local project metadata
+.vercel
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
