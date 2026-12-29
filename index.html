@@ -28,124 +28,87 @@
     </button>
   </div>
 
-  <!-- 2. KALKI Two-Tier Header + Fabindia Multi-Column Mega-Menu -->
+  <!-- 2. Nishorama-Inspired Minimal Floating Pill Header + Smooth Scroll Morph -->
   <header class="site-header" id="site-header">
-    <!-- Row 1: Utility Bar -->
-    <div class="header-top">
-      <div class="header-inner header-top-inner">
-        <div class="header-left">
-          <button type="button" class="icon-btn mobile-only" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
-              <line x1="3" y1="6.5" x2="21" y2="6.5"/>
-              <line x1="3" y1="12" x2="21" y2="12"/>
-              <line x1="3" y1="17.5" x2="15" y2="17.5"/>
-            </svg>
-          </button>
+    <div class="header-inner header-bar">
+      <!-- Left: 6 Clean Pill Links (morph smoothly into compact Menu pill on scroll) -->
+      <div class="header-left">
+        <button type="button" class="icon-pill mobile-only" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="15" y2="12"/>
+            <line x1="4" y1="17" x2="12" y2="17"/>
+          </svg>
+        </button>
 
-          <nav class="segment-nav desktop-only" aria-label="Brand segments">
-            <a href="#curated-fits" class="is-active" data-filter-link="all">Women</a>
-            <a href="#trending-styles">Festive</a>
-            <a href="#mehek">Mehek</a>
-            <a href="#celebrity-spotted">Atelier</a>
-            <button type="button" class="find-store-btn" id="find-store-btn">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3 9.5 4.8 4h14.4L21 9.5M4 10v9.5a.5.5 0 0 0 .5.5h15a.5.5 0 0 0 .5-.5V10"/>
-                <path d="M9.5 20v-6h5v6M3 9.5a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/>
-              </svg>
-              <span>Find Store</span>
-            </button>
-          </nav>
-        </div>
+        <nav class="nicho-pills desktop-only" id="nicho-pills" aria-label="Primary navigation">
+          <a href="#new-in" class="nav-pill">New in</a>
+          <button type="button" class="nav-pill" data-mega-trigger="ready-to-ship" aria-expanded="false">Shop All</button>
+          <button type="button" class="nav-pill" data-mega-trigger="kurta-sets" aria-expanded="false">Kurta Sets</button>
+          <a href="#trending-styles" class="nav-pill nav-pill-live">Trending<span class="live-dot" aria-hidden="true"></span></a>
+          <button type="button" class="nav-pill" data-mega-trigger="festive-silk" aria-expanded="false">Festive</button>
+          <button type="button" class="nav-pill" data-mega-trigger="co-ord-sets" aria-expanded="false">Co-Ords</button>
+        </nav>
 
-        <a href="#top" class="brand-logo" aria-label="Mimakiya by MClothings home">
-          <img
-            src="https://mimakiya.com/cdn/shop/files/Mimakiya_Logo_PNG_6d369d94-fa30-4889-a6ab-d31e256ae1eb.png?v=1793804358&width=600"
-            alt="Mimakiya by MClothings"
-            width="160"
-            height="52"
-          >
+        <button type="button" class="menu-morph-pill desktop-only" id="desktop-menu-btn" aria-label="Open full menu" aria-controls="nav-drawer">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8"/>
+            <line x1="4" y1="16" x2="16" y2="16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <!-- Center: Crisp Mimakiya Wordmark -->
+      <a href="#top" class="brand-logo" aria-label="Mimakiya by MClothings home">
+        <img
+          src="https://mimakiya.com/cdn/shop/files/Mimakiya_Logo_PNG_6d369d94-fa30-4889-a6ab-d31e256ae1eb.png?v=1793804358&width=600"
+          alt="Mimakiya by MClothings"
+          width="160"
+          height="52"
+        >
+      </a>
+
+      <!-- Right: Minimal Circular White Utility Icons + Unified "Cart | 0" Pill -->
+      <div class="header-actions">
+        <a href="#shoppable-reels" class="icon-pill story-pill desktop-only" title="Watch & Shop Reels" aria-label="Watch shoppable reels">
+          <span>MK</span>
         </a>
 
-        <div class="header-actions">
-          <!-- KALKI Inline Search + Visual Search Icon Slot -->
-          <div class="header-search-bar desktop-only" role="search">
-            <button type="button" class="header-search-trigger" id="search-inline-trigger" aria-label="Search Mimakiya catalog">
-              <span class="search-placeholder">Search kurta sets, Chanderi…</span>
-            </button>
-            <button type="button" class="search-visual-btn" id="visual-search-btn" title="Visual search (add-on ready)" aria-label="Visual search info">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/>
-                <circle cx="12" cy="12" r="3.2"/>
-              </svg>
-            </button>
-            <button type="button" class="search-submit-btn" id="search-icon-submit" aria-label="Open search">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="7"/>
-                <path d="m20 20-3.5-3.5"/>
-              </svg>
-            </button>
-          </div>
+        <button type="button" class="icon-pill badge-btn" id="wishlist-open" aria-label="Open wishlist" aria-controls="wishlist-dialog">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1Z"/>
+          </svg>
+          <span class="count-badge" id="wishlist-count" hidden>0</span>
+        </button>
 
-          <button type="button" class="icon-btn mobile-only" id="search-open" aria-label="Search products" aria-controls="search-dialog">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"/>
-              <path d="m20 20-3.5-3.5"/>
-            </svg>
-          </button>
+        <button type="button" class="icon-pill desktop-only" id="search-open" aria-label="Search products" aria-controls="search-dialog">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"/>
+            <path d="m19.5 19.5-3.6-3.6"/>
+          </svg>
+        </button>
 
-          <a class="icon-btn wa-icon-link desktop-only" href="https://wa.me/918849846661?text=Hi%20Mimakiya%2C%20I%20would%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
-              <path d="M9.5 8.8c.2-.4.5-.4.8-.4h.6c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.5.6c-.1.1-.1.3 0 .5a6.6 6.6 0 0 0 2.7 2.4c.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.3.3.6a2.3 2.3 0 0 1-2.1 1.7c-1.4 0-3.4-.9-4.9-2.4s-2.4-3.3-2.3-4.6c0-.4.3-.7.9-1Z"/>
-            </svg>
-          </a>
+        <button type="button" class="icon-pill desktop-only" id="account-btn" aria-label="Book live shopping or sign in">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8.5" r="3.5"/>
+            <path d="M5 19.5a7 7 0 0 1 14 0"/>
+          </svg>
+        </button>
 
-          <button type="button" class="icon-btn desktop-only" id="account-btn" aria-label="Book live shopping or sign in">
-            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="8" r="4"/>
-              <path d="M4.5 20a7.5 7.5 0 0 1 15 0"/>
-            </svg>
-          </button>
-
-          <button type="button" class="icon-btn badge-btn" id="wishlist-open" aria-label="Open wishlist" aria-controls="wishlist-dialog">
-            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 20.5s-7.5-4.6-9.5-9.1C1.1 8.2 3.1 4.5 6.8 4.5c2.1 0 3.7 1.1 5.2 2.9 1.5-1.8 3.1-2.9 5.2-2.9 3.7 0 5.7 3.7 4.3 6.9-2 4.5-9.5 9.1-9.5 9.1Z"/>
-            </svg>
-            <span class="count-badge" id="wishlist-count" hidden>0</span>
-          </button>
-
-          <button type="button" class="bag-btn" id="cart-open" aria-label="Open shopping bag" aria-controls="cart-dialog">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5.5 8h13l1.2 12.2a1 1 0 0 1-1 1.1H5.3a1 1 0 0 1-1-1.1L5.5 8Z"/>
-              <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2"/>
-            </svg>
-            <span class="bag-count" id="cart-count">0</span>
-          </button>
-        </div>
+        <button type="button" class="cart-pill" id="cart-open" aria-label="Open shopping bag" aria-controls="cart-dialog">
+          <span class="cart-pill-label desktop-only">Cart</span>
+          <span class="cart-pill-div desktop-only" aria-hidden="true"></span>
+          <svg class="mobile-only" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5.5 8h13l1.1 12.1a1 1 0 0 1-1 1.1H5.4a1 1 0 0 1-1-1.1L5.5 8Z"/>
+            <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2"/>
+          </svg>
+          <span class="bag-count" id="cart-count">0</span>
+        </button>
       </div>
     </div>
 
-    <!-- Row 2: Category Navigation Bar (KALKI Ready-to-Ship Pill + Fabindia Mega-Menu Triggers) -->
-    <div class="header-bottom desktop-only">
-      <div class="header-inner">
-        <nav class="category-nav" id="category-nav" aria-label="Product categories">
-          <button type="button" class="cat-link cat-pill-rts" data-mega-trigger="ready-to-ship" aria-expanded="false">Ready to Ship</button>
-          <button type="button" class="cat-link" data-mega-trigger="kurta-sets" aria-expanded="false">Kurta Sets</button>
-          <button type="button" class="cat-link" data-mega-trigger="festive-silk" aria-expanded="false">Festive Silk</button>
-          <button type="button" class="cat-link" data-mega-trigger="mull-chanderi" aria-expanded="false">Mull Chanderi</button>
-          <button type="button" class="cat-link" data-mega-trigger="co-ord-sets" aria-expanded="false">Co-Ord Sets</button>
-          <a href="#lookbook" class="cat-link">Gowns</a>
-          <a href="#bestsellers" class="cat-link">Bestsellers</a>
-          <a href="#new-in" class="cat-link">New In</a>
-          <a href="#shoppable-reels" class="cat-link cat-link-story">Reels</a>
-          <a href="#celebrity-spotted" class="cat-link">Celebrity Edit</a>
-          <a href="#our-stores" class="cat-link">Our Stores</a>
-          <a href="#curated-fits" class="cat-link">Sale</a>
-        </nav>
-      </div>
-    </div>
-
-    <!-- Fabindia-Style Multi-Column Mega-Menu Panel -->
+    <!-- Smooth Slide-Down Mega-Menu Panel -->
     <div class="mega-menu" id="mega-menu" role="region" aria-label="Category menu" hidden>
       <div class="mega-menu-inner" id="mega-menu-content"></div>
     </div>

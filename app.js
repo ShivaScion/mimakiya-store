@@ -146,9 +146,13 @@
   /* ---------------- 2. Header Scroll + Fabindia Mega-Menu ---------------- */
   function initHeaderAndMegaMenu() {
     const header = byId('site-header');
-    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 36);
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 120);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
+
+    byId('desktop-menu-btn')?.addEventListener('click', () => {
+      openDialog(byId('nav-drawer'));
+    });
 
     // Scroll progress hairline JS fallback when scroll() timeline unsupported
     if (!CSS.supports('(animation-timeline: scroll()) and (animation-range: entry)')) {

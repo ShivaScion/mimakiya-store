@@ -399,22 +399,23 @@ main section[id] { scroll-margin-top: 126px; }
 .announcement-bar.is-paused .ticker-toggle .icon-play { display: block; }
 
 /* ==========================================================================
-   2. KALKI Two-Tier Header + Fabindia Multi-Column Mega-Menu
+   2. Nishorama-Inspired Minimal Pill Header + Silky Scroll Morph
    ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 900;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
-  transition: background-color var(--t-med) ease, box-shadow var(--t-med) ease;
+  background: rgba(246, 244, 240, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: background-color 360ms var(--ease-luxury), border-color 360ms var(--ease-luxury), box-shadow 360ms var(--ease-luxury);
 }
 
 .site-header.is-scrolled {
-  background: rgba(255, 255, 255, 0.97);
-  box-shadow: 0 8px 28px -18px rgba(37, 19, 15, 0.18);
+  background: rgba(246, 244, 240, 0.94);
+  border-bottom-color: rgba(53, 29, 23, 0.08);
+  box-shadow: 0 10px 30px -22px rgba(37, 19, 15, 0.22);
 }
 
 .header-inner {
@@ -423,149 +424,171 @@ main section[id] { scroll-margin-top: 126px; }
   padding: 0 var(--gutter);
 }
 
-.header-top-inner {
+.header-bar {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 16px;
-  min-height: 66px;
-  transition: min-height var(--t-med) var(--ease-luxury);
+  min-height: 70px;
+  transition: min-height 360ms var(--ease-luxury);
 }
-.site-header.is-scrolled .header-top-inner { min-height: 56px; }
+.site-header.is-scrolled .header-bar { min-height: 60px; }
 
-.header-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
-
-.segment-nav {
+.header-left {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: clamp(10px, 1.3vw, 18px);
-}
-.segment-nav a,
-.find-store-btn {
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  white-space: nowrap;
-  padding: 4px 0;
-  position: relative;
-  transition: color var(--t-fast) ease;
-}
-.segment-nav a.is-active,
-.segment-nav a:hover,
-.find-store-btn:hover { color: var(--ink); }
-.segment-nav a.is-active::after {
-  content: "";
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  height: 1.5px;
-  background: var(--ink);
+  min-width: 0;
+  min-height: 36px;
 }
 
-.find-store-btn {
+/* Nishorama compact white pill nav links */
+.nicho-pills {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  transition: opacity 280ms var(--ease-luxury), transform 340ms var(--ease-luxury), visibility 280ms;
+}
+.site-header.is-scrolled .nicho-pills {
+  opacity: 0;
+  transform: translateY(-8px) scale(0.96);
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.nav-pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding-left: 12px;
-  margin-left: 4px;
-  border-left: 1px solid var(--line);
-  text-transform: none;
-  letter-spacing: 0.02em;
+  justify-content: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(53, 29, 23, 0.09);
+  box-shadow: 0 2px 8px -4px rgba(37, 19, 15, 0.14);
   font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  white-space: nowrap;
+  transition: transform 200ms var(--ease-snappy), background-color 200ms ease, color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
+.nav-pill:hover,
+.nav-pill[aria-expanded="true"] {
+  background: var(--espresso-dark);
+  color: var(--ink-on-dark);
+  border-color: var(--espresso-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px -10px rgba(37, 19, 15, 0.35);
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e11d48;
+  box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+  animation: live-pulse 2.2s ease-in-out infinite;
+}
+@keyframes live-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.22); opacity: 0.72; }
+}
+
+/* Compact espresso "Menu" pill that glides in on scroll (Nishorama pattern) */
+.menu-morph-pill {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(calc(-50% + 8px)) scale(0.94);
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--espresso-dark);
+  color: var(--ink-on-dark);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 20px -10px rgba(37, 19, 15, 0.4);
+  transition: opacity 280ms var(--ease-luxury), transform 340ms var(--ease-luxury), background-color 180ms ease, visibility 280ms;
+}
+.site-header.is-scrolled .menu-morph-pill {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+  pointer-events: auto;
+  visibility: visible;
+}
+.menu-morph-pill:hover { background: var(--ink); }
 
 .brand-logo {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 168px;
-  height: 52px;
+  width: 162px;
+  height: 50px;
   overflow: visible;
   flex-shrink: 0;
 }
 .brand-logo img {
-  height: 46px;
+  height: 44px;
   width: auto;
   object-fit: contain;
-  transform: scale(2.35);
+  transform: scale(2.25);
   transform-origin: center;
-  transition: transform var(--t-med) var(--ease-luxury);
+  transition: transform 340ms var(--ease-luxury);
 }
-.site-header.is-scrolled .brand-logo { height: 46px; }
-.site-header.is-scrolled .brand-logo img { transform: scale(2.05); }
+.site-header.is-scrolled .brand-logo img { transform: scale(2.0); }
 
 .header-actions {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: clamp(6px, 0.9vw, 12px);
+  gap: 7px;
 }
 
-/* Inline KALKI Search Bar */
-.header-search-bar {
-  display: flex;
-  align-items: center;
-  height: 36px;
-  width: clamp(190px, 19vw, 256px);
-  background: var(--canvas);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  overflow: hidden;
-  transition: border-color var(--t-fast) ease, background-color var(--t-fast) ease;
-}
-.header-search-bar:hover { border-color: var(--line-strong); background: var(--surface); }
-
-.header-search-trigger {
-  flex: 1;
-  min-width: 0;
-  height: 100%;
-  text-align: left;
-  padding: 0 10px;
-  font-size: 12.5px;
-  color: var(--ink-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.search-visual-btn {
-  width: 30px;
-  height: 100%;
-  display: grid;
-  place-items: center;
-  color: var(--ink-muted);
-  transition: color var(--t-fast) ease;
-}
-.search-visual-btn:hover { color: var(--ink); }
-.search-submit-btn {
-  width: 36px;
-  height: 100%;
-  display: grid;
-  place-items: center;
-  background: var(--espresso-dark);
-  color: var(--ink-on-dark);
-  flex-shrink: 0;
-}
-
-.icon-btn {
+.icon-pill {
   position: relative;
   width: 36px;
   height: 36px;
   border-radius: 50%;
   display: grid;
   place-items: center;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(53, 29, 23, 0.09);
+  box-shadow: 0 2px 8px -4px rgba(37, 19, 15, 0.14);
   color: var(--ink);
-  transition: background-color var(--t-fast) ease, transform var(--t-fast) var(--ease-snappy);
+  transition: transform 200ms var(--ease-snappy), background-color 200ms ease, color 200ms ease, border-color 200ms ease;
 }
-.icon-btn.mobile-only { display: none; }
-.icon-btn:hover { background: var(--panel); }
-.icon-btn:active { transform: scale(0.93); }
-.wa-icon-link { color: var(--emerald); }
+.icon-pill.mobile-only { display: none; }
+.icon-pill:hover {
+  background: var(--espresso-dark);
+  color: var(--ink-on-dark);
+  border-color: var(--espresso-dark);
+  transform: translateY(-1px);
+}
+.icon-pill:active { transform: scale(0.94); }
+
+.story-pill {
+  font-family: var(--font-serif);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1.5px solid #c98f6d;
+  color: var(--espresso-dark);
+}
+.story-pill:hover { background: var(--espresso-dark); border-color: var(--espresso-dark); color: #fff; }
 
 .count-badge {
   position: absolute;
-  top: 2px;
-  right: 1px;
+  top: -3px;
+  right: -2px;
   min-width: 16px;
   height: 16px;
   padding: 0 4px;
@@ -574,99 +597,67 @@ main section[id] { scroll-margin-top: 126px; }
   place-items: center;
   background: var(--sindoor);
   color: #fff;
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
 .count-badge[hidden] { display: none; }
 
-.bag-btn {
+/* Unified Nishorama-style "Cart | 0" capsule button */
+.cart-pill {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 9px;
   height: 36px;
-  padding: 0 12px;
-  border-radius: var(--r-pill);
-  border: 1px solid var(--line-strong);
-  background: var(--surface);
+  padding: 0 15px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(53, 29, 23, 0.1);
+  box-shadow: 0 2px 8px -4px rgba(37, 19, 15, 0.14);
   font-size: 12px;
-  font-weight: 700;
-  transition: background-color var(--t-fast) ease, color var(--t-fast) ease, border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-snappy);
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  transition: transform 200ms var(--ease-snappy), background-color 200ms ease, color 200ms ease, border-color 200ms ease;
 }
-.bag-btn:hover { background: var(--espresso-dark); color: var(--ink-on-dark); border-color: var(--espresso-dark); }
-.bag-btn.is-pop { animation: bag-pop 360ms var(--ease-luxury); }
+.cart-pill-div {
+  width: 1px;
+  height: 14px;
+  background: rgba(53, 29, 23, 0.22);
+  transition: background-color 200ms ease;
+}
+.cart-pill:hover {
+  background: var(--espresso-dark);
+  color: var(--ink-on-dark);
+  border-color: var(--espresso-dark);
+  transform: translateY(-1px);
+}
+.cart-pill:hover .cart-pill-div { background: rgba(255, 255, 255, 0.35); }
+.cart-pill.is-pop { animation: bag-pop 360ms var(--ease-luxury); }
 @keyframes bag-pop {
   0% { transform: scale(1); }
-  45% { transform: scale(1.1); }
+  45% { transform: scale(1.08); }
   100% { transform: scale(1); }
 }
 
-/* Row 2: Category Navigation */
-.header-bottom {
-  border-top: 1px solid rgba(53, 29, 23, 0.06);
+/* Keep mobile menu/icon visibility crisp */
+@media (max-width: 1120px) {
+  .nicho-pills { gap: 5px; }
+  .nav-pill { padding: 0 11px; font-size: 11.5px; }
 }
-.category-nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(12px, 1.55vw, 24px);
-  min-height: 44px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.category-nav::-webkit-scrollbar { display: none; }
-
-.cat-link {
-  position: relative;
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: 0.065em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  padding: 10px 0;
-  color: var(--ink);
-  transition: color var(--t-fast) ease;
-}
-.cat-link::after {
-  content: "";
-  position: absolute;
-  left: 0; right: 0; bottom: 4px;
-  height: 1.5px;
-  background: var(--sindoor);
-  transform: scaleX(0);
-  transform-origin: center;
-  transition: transform var(--t-fast) var(--ease-luxury);
-}
-.cat-link:hover::after,
-.cat-link[aria-expanded="true"]::after { transform: scaleX(1); }
-.cat-link[aria-expanded="true"] { color: var(--sindoor); }
-
-/* Heirloom Crimson Ready-to-Ship Pill (KALKI nod, restrained tone) */
-.cat-pill-rts {
-  background: var(--sindoor);
-  color: #fff;
-  padding: 5px 12px;
-  border-radius: 5px;
-  letter-spacing: 0.07em;
-  transition: background-color var(--t-fast) ease, transform var(--t-fast) var(--ease-snappy);
-}
-.cat-pill-rts::after { display: none; }
-.cat-pill-rts:hover,
-.cat-pill-rts[aria-expanded="true"] { background: var(--sindoor-dark); color: #fff; transform: translateY(-1px); }
-
-.cat-link-story {
-  color: var(--espresso-dark);
-}
-.cat-link-story::before {
-  content: "";
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--sindoor);
-  margin-right: 5px;
-  vertical-align: middle;
+@media (max-width: 900px) {
+  .header-bar { min-height: 60px; grid-template-columns: 1fr auto 1fr; }
+  .icon-pill.mobile-only { display: grid; }
+  .desktop-only { display: none !important; }
+  .cart-pill { width: 36px; padding: 0; justify-content: center; border-radius: 50%; gap: 0; }
+  .cart-pill .bag-count {
+    position: absolute; top: -3px; right: -2px;
+    min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px;
+    background: var(--espresso-dark); color: #fff; font-size: 9.5px; font-weight: 700;
+    display: grid; place-items: center;
+  }
 }
 
 /* Fabindia-Style Multi-Column Mega-Menu Panel */
