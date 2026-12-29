@@ -128,6 +128,8 @@
   /* ---------------- 1. Announcement Bar ---------------- */
   function renderAnnouncements() {
     const track = byId('announcement-track');
+    const toggle = byId('ticker-toggle');
+    if (!track || !toggle) return;
     const items = DATA.announcements || [];
     const build = () => items.map((it) => `
       <span class="ticker-item">${ICONS[it.icon] || ''}<span>${it.text}</span></span>
@@ -136,7 +138,6 @@
     track.innerHTML = build() + build();
 
     const bar = document.querySelector('.announcement-bar');
-    const toggle = byId('ticker-toggle');
     toggle.addEventListener('click', () => {
       const paused = bar.classList.toggle('is-paused');
       toggle.setAttribute('aria-label', paused ? 'Play announcements' : 'Pause announcements');
@@ -624,7 +625,7 @@
   function initReels() {
     renderReelsStrip();
     byId('open-first-reel').addEventListener('click', () => openReel(0));
-    byId('floating-story-ring').addEventListener('click', () => openReel(0));
+    byId('floating-story-ring')?.addEventListener('click', () => openReel(0));
     byId('reel-close-btn').addEventListener('click', () => closeTopLayer(byId('reel-dialog')));
     byId('reel-prev').addEventListener('click', () => openReel(state.reelIdx - 1));
     byId('reel-next').addEventListener('click', () => openReel(state.reelIdx + 1));

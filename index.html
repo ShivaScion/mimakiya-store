@@ -17,15 +17,9 @@
   <!-- Subtle Scroll Progress Hairline -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- 1. KALKI-Style Thin Dark Announcement Bar (WCAG 2.2.2 Pauseable) -->
-  <div class="announcement-bar" role="region" aria-label="Store announcements">
-    <div class="announcement-viewport">
-      <div class="announcement-track" id="announcement-track"></div>
-    </div>
-    <button type="button" class="ticker-toggle" id="ticker-toggle" aria-label="Pause announcements" title="Pause announcements">
-      <svg class="icon-pause" viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.5" height="11" rx="1"/><rect x="9.5" y="2.5" width="3.5" height="11" rx="1"/></svg>
-      <svg class="icon-play" viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>
-    </button>
+  <!-- 1. Quiet Single-Line Luxury Announcement Bar (zero marquee clutter) -->
+  <div class="announcement-bar" role="region" aria-label="Store announcement">
+    <p class="announcement-quiet">Complimentary shipping above ₹2,999 &nbsp;·&nbsp; 24-hour dispatch on ready-to-ship styles</p>
   </div>
 
   <!-- 2. Nishorama-Inspired Minimal Floating Pill Header + Smooth Scroll Morph -->
@@ -150,9 +144,8 @@
     <!-- 5. KALKI Highlighted Video / "Trending Styles" 5-Card Staggered Coverflow -->
     <section class="section-pad coverflow-section reveal-section" id="trending-styles" aria-roledescription="carousel" aria-label="Trending Styles video lookbook">
       <div class="section-head section-head-center">
-        <span class="eyebrow">Motion Lookbook · Ready to Wear</span>
+        <span class="eyebrow">Motion Lookbook</span>
         <h2 class="section-title-serif">Trending Styles</h2>
-        <p class="section-sub">Swipe through our most-loved silhouettes in motion. Tap any center frame to inspect fabric, sizes, and instant dispatch.</p>
       </div>
 
       <div class="coverflow-shell">
@@ -228,8 +221,8 @@
       <div class="capsule-card">
         <div class="capsule-media">
           <img
-            src="https://mimakiya.com/cdn/shop/files/mclothings_website_banner_11.png?v=1764245466&width=1800"
-            alt="Mehek pastel kurta collection showcasing rose, sage, aqua, lilac, and lemon ensembles"
+            src="./assets/ease_travel_corridor.jpg"
+            alt="Champagne embroidered linen silk kurta set in sunlit corridor"
             loading="lazy"
           >
         </div>
@@ -301,9 +294,8 @@
     <section class="section-pad celebrity-section reveal-section" id="celebrity-spotted">
       <div class="section-head">
         <div>
-          <span class="eyebrow">Spotlight · Styled Looks</span>
+          <span class="eyebrow">Styled Looks</span>
           <h2 class="section-title-serif">Celebrity Spotted</h2>
-          <p class="section-sub">Editorial muses &amp; festive spotlights linked straight to the exact Mimakiya ensemble. <span class="placeholder-note">(Demo muse portraits — swappable via Shopify Metaobjects)</span></p>
         </div>
         <div class="strip-controls">
           <button type="button" class="circle-ctrl subtle" data-scroll-target="celebrity-track" data-dir="-1" aria-label="Scroll celebrity looks left">
@@ -322,9 +314,8 @@
     <section class="section-pad stores-section reveal-section" id="our-stores">
       <div class="section-head">
         <div>
-          <span class="eyebrow">Flagship Experience · Surat &amp; Virtual</span>
-          <h2 class="section-title-serif">Our Stores &amp; Atelier</h2>
-          <p class="section-sub">Step into our world of textiles — book an in-person styling table in Surat or join us over a private live video session.</p>
+          <span class="eyebrow">Surat &amp; Virtual</span>
+          <h2 class="section-title-serif">Our Stores</h2>
         </div>
         <button type="button" class="btn-outline" id="open-stores-btn">Store Locator &amp; Hours</button>
       </div>
@@ -457,30 +448,12 @@
     </div>
   </footer>
 
-  <!-- 16. Global Floating Utilities (Lakshita Story Ring + KALKI WhatsApp & Live Shopping) -->
-  <button type="button" class="floating-story-ring" id="floating-story-ring" aria-label="Watch Mimakiya shoppable story reels">
-    <span class="story-ring-avatar">
-      <img src="https://mimakiya.com/cdn/shop/files/DSC7582.jpg?v=1793885643&width=300" alt="" width="56" height="56">
-      <span class="ring-play-badge" aria-hidden="true">▶</span>
-    </span>
-    <span class="story-ring-label">Stories</span>
-  </button>
-
-  <div class="floating-utility-stack" aria-label="Quick concierge actions">
-    <a class="float-pill float-wa" href="https://wa.me/918849846661?text=Hi%20Mimakiya%2C%20I%20would%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat">
-      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
-      </svg>
-      <span>WhatsApp Chat</span>
-    </a>
-    <button type="button" class="float-pill float-live" data-open-live aria-label="Live Video Shopping">
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="2.5" y="6" width="13.5" height="12" rx="2.5"/>
-        <path d="m16 10.5 5.5-3v9l-5.5-3"/>
-      </svg>
-      <span>Live Shopping</span>
-    </button>
-  </div>
+  <!-- 16. Single Discreet Concierge Button (zero hero/content overlap) -->
+  <a class="floating-concierge" href="https://wa.me/918849846661?text=Hi%20Mimakiya%2C%20I%20would%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener noreferrer" aria-label="Chat with Mimakiya on WhatsApp" title="WhatsApp Styling Concierge">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
+    </svg>
+  </a>
 
   <!-- DIALOG 1: Full-Screen Lakshita 9:16 Shoppable Reel Viewer -->
   <dialog class="reel-dialog" id="reel-dialog" aria-label="Shoppable story reel viewer">

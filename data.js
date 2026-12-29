@@ -18,44 +18,41 @@ window.MIMAKIYA_DATA = {
   "heroSlides": [
     {
       "id": "slide-1",
-      "eyebrow": "MClothings · New Season Edit",
-      "title": "Be uniquely you.",
-      "subtitle": "Fashion that doesn’t ask permission, and neither should you. Handpicked kurta sets, shimmering festive weaves, and effortless everyday silhouettes.",
-      "ctaText": "Shop New Arrivals",
+      "eyebrow": "New Season Edit",
+      "title": "Silk, Chanderi & Grace.",
+      "subtitle": "Effortless silhouettes tailored for celebrations and easy movement.",
+      "ctaText": "Shop Collection",
       "ctaHref": "#new-in",
-      "secondaryText": "Explore Kurta Sets",
-      "secondaryHref": "#curated-fits",
-      "image": "https://mimakiya.com/cdn/shop/files/mclothings_website_banner_13.png?v=1764245328&width=1800",
-      "alt": "Mimakiya new season kurta set collection against sunlit linen wall",
-      "layout": "split-left",
-      "tag": "Ready to Ship · 24h"
+      "secondaryText": "Watch Stories",
+      "secondaryHref": "#shoppable-reels",
+      "image": "./assets/hero_grace_sangeet.jpg",
+      "alt": "Woman moving gracefully in mauve Salsa Crush silk kurta set at an evening sangeet",
+      "layout": "caption-bar"
     },
     {
       "id": "slide-2",
-      "eyebrow": "Editorial Lookbook",
-      "title": "Silk, Chanderi & Grace.",
-      "subtitle": "Three timeless moods tailored for festive mornings, family gatherings, and effortless evening wear.",
-      "ctaText": "Shop Bestsellers",
-      "ctaHref": "#bestsellers",
+      "eyebrow": "Heritage Craft",
+      "title": "Made for sacred moments.",
+      "subtitle": "Ivory embroidery and crimson bandhani woven in Surat.",
+      "ctaText": "Explore Kurta Sets",
+      "ctaHref": "#curated-fits",
       "secondaryText": "View Lookbook",
       "secondaryHref": "#lookbook",
-      "image": "https://mimakiya.com/cdn/shop/files/mclothings_website_banner_12.png?v=1764245395&width=1800",
-      "alt": "Mimakiya MClothings editorial triptych featuring lilac, sage, and ivory kurta sets",
-      "layout": "caption-bar",
-      "tag": "New Season Lookbook"
+      "image": "./assets/hero_tradition_ritual.jpg",
+      "alt": "Woman walking calmly in ivory and crimson bandhani sharara in a sunlit courtyard",
+      "layout": "caption-bar"
     },
     {
       "id": "slide-3",
-      "tag": "Mehek Capsule",
-      "eyebrow": "Signature Pastel Edit",
+      "eyebrow": "Mehek Capsule",
       "title": "Sunlight woven in silk.",
-      "subtitle": "Breathable Mull Chanderi and luminous shimmer kurtas crafted for intimate celebrations, festive lunches, and golden-hour portraits.",
+      "subtitle": "Airy blush Mull Chanderi built for warm daytime gatherings.",
       "ctaText": "Explore Mehek",
       "ctaHref": "#mehek",
-      "secondaryText": "Watch Stories",
-      "secondaryHref": "#shoppable-reels",
-      "image": "https://mimakiya.com/cdn/shop/files/mclothings_website_banner_11.png?v=1764245466&width=1800",
-      "alt": "Mehek pastel kurta collection showcasing rose, sage, aqua, lilac, and lemon ensembles",
+      "secondaryText": "Shop Bestsellers",
+      "secondaryHref": "#bestsellers",
+      "image": "./assets/hero_beauty_daylight.jpg",
+      "alt": "Woman walking on a sunlit veranda in blush embroidered Mull Chanderi kurta set",
       "layout": "caption-bar"
     }
   ],
@@ -65,8 +62,8 @@ window.MIMAKIYA_DATA = {
     "subtitle": "Mehek brings together breathable fabrics, lively prints, and timeless charm for the woman who carries grace in every season.",
     "ctaText": "Explore Mehek Edit",
     "ctaHref": "#chanderi-edit",
-    "image": "https://mimakiya.com/cdn/shop/files/mclothings_website_banner_11.png?v=1764245466&width=1800",
-    "alt": "Mehek pastel kurta collection showcasing rose, sage, aqua, lilac, and lemon ensembles"
+    "image": "./assets/ease_travel_corridor.jpg",
+    "alt": "Champagne embroidered linen silk kurta set in sunlit corridor"
   },
   "collections": [
     {
